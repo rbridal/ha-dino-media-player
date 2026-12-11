@@ -3,7 +3,7 @@
 Home Assistant custom integration (HACS) for the outdoor Dino media player.
 
 ## Ownership
-- **Casa-Rob** owns this home project. Masta-Rob only routes.
+- **Inventa-Rob** owns this HA integration for the device he builds. Masta-Rob only routes.
 - Flag Rob only for real policy changes.
 
 ## Safety (always wins)
@@ -19,7 +19,9 @@ Home Assistant custom integration (HACS) for the outdoor Dino media player.
 
 ## Standing rules that apply here
 - No secrets in git. MyHACS approve policy. No voice-assistant exposure.
+- All questions and approval requests must be cards (RULES.md #12). Every card ends with “Let’s Discuss.”
 
 ## Change log
 - 2026-11-04 — Masta-Rob — Initial DIRECTIVES.md.
 - 2026-11-13 — Rob — Ownership moved to Casa-Rob (home).
+- 2026-12-10 — Rob — Ownership to Inventa-Rob (device HA integration).
